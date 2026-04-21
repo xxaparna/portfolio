@@ -1,0 +1,90 @@
+.contact-section {
+  background: var(--ink);
+  color: var(--cream);
+}
+.contact-label { color: rgba(244,239,228,0.35); }
+.contact-label::after { background: rgba(244,239,228,0.1); }
+.contact-title { color: var(--cream); }
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6rem;
+}
+.contact-intro {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 300;
+  line-height: 1.7;
+  color: rgba(244,239,228,0.6);
+  margin-bottom: 3rem;
+}
+.contact-info-item {
+  display: flex; flex-direction: column; gap: 0.25rem;
+  padding: 1.5rem 0;
+  border-bottom: 1px solid rgba(244,239,228,0.1);
+}
+.contact-info-label {
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: rgba(244,239,228,0.35);
+}
+.contact-info-value {
+  font-size: 0.95rem;
+  color: var(--cream);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.contact-info-value:hover { color: var(--accent); }
+
+.contact-form {
+  display: flex; flex-direction: column; gap: 1.5rem;
+}
+.form-field { display: flex; flex-direction: column; gap: 0.5rem; }
+.form-label {
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: rgba(244,239,228,0.35);
+}
+.form-input, .form-textarea {
+  background: rgba(244,239,228,0.05);
+  border: 1px solid rgba(244,239,228,0.15);
+  color: var(--cream);
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  padding: 0.85rem 1rem;
+  outline: none;
+  transition: border-color 0.2s;
+  resize: none;
+  width: 100%;
+}
+.form-input:focus, .form-textarea:focus { border-color: var(--accent); }
+.form-input::placeholder, .form-textarea::placeholder { color: rgba(244,239,228,0.2); }
+.btn-submit {
+  display: inline-flex; align-items: center; gap: 0.75rem;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink);
+  background: var(--cream);
+  padding: 1rem 2rem;
+  border: none;
+  cursor: none;
+  transition: background 0.3s, transform 0.2s;
+  align-self: flex-start;
+}
+.btn-submit:hover { background: var(--accent); transform: translateY(-2px); }
+.form-feedback {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  color: var(--accent);
+  margin-top: -0.5rem;
+}
+@media (max-width: 900px) {
+  .contact-grid { grid-template-columns: 1fr; gap: 3rem; }
+}
